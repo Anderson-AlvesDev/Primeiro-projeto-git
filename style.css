@@ -1,0 +1,143 @@
+* {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    margin-top: 47px;
+    margin-left: 42px;
+}
+
+.link-header {
+    margin-left: 32px;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    text-align: center;
+    color: #17233D;
+    cursor: pointer;
+    text-decoration: none;
+
+}
+
+#button-header {
+    width: 124px;
+    height: 51px;
+    margin-left: 32px;
+    font-weight: 500;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 1px solid #4CB538;
+    background-color: #6FBF44;
+    color: white;
+    cursor: pointer;
+}
+
+.logo-image {
+    display: inline-block;
+    width: 595;
+    height: 500;
+    margin-top: 246px;
+    margin-left: 121px;
+
+}
+
+div {
+    display: inline-block;
+    margin-top: 342px;
+    margin-left: 84px;
+}
+
+h1 {
+    
+    font-weight: 700px;
+    font-size: 62px;
+    line-height: 82px;
+    color: #161A49;
+    width: 582px;
+}
+
+p {
+    margin-top: 47px;
+    margin-bottom: 55px;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 33px;
+    letter-spacing: 0.5px;
+    color: #4B505A;
+    width: 493px;
+}
+
+#link-div {
+    font-weight: 500;
+    font-size: 18px;
+    letter-spacing: 1px;
+    color: #6FBF44;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+@media screen and (max-width:720px) {
+    .link-header {
+        display: none;
+    }
+
+    div {
+         display: block;
+         margin: 124px 57px 0 55px;
+    }
+
+    h1 {
+        font-size: 30px;
+        line-height: 30px;
+        letter-spacing: 0.6px;
+        text-align: center;
+        width: 100%;
+        height: auto;
+    }
+
+    p {
+        font-size: 18px;
+        line-height: 33px;
+        letter-spacing: 0.5px;
+        text-align: center;
+        width: 100%;
+        height: auto;
+    }
+
+    #link-div {
+                display: block;
+                font-size: 18px;
+                line-height: 100%;
+                letter-spacing: 1px;
+                width: 100%;
+                text-align: center;
+    }
+
+    .logo-image{
+                display: block;
+                padding: 0;
+                margin: 0 10px;
+                width: 97%;
+                height: auto;
+                position: fixed;
+                bottom: 22px;
+                
+                
+                
+    }
+
+    #button-header {
+        position: fixed;
+        top: 17px;
+        right: 15px;
+        width: 91px;
+        height: 31px;
+        font-size: 12px;
+        line-height: 100%;
+        letter-spacing: 1px;
+
+    }
+}
